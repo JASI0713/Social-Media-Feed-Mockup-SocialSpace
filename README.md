@@ -45,9 +45,13 @@ SocialSpace is a frontend social media website developed using HTML, CSS, and Ja
 - **Project Type:** Frontend Web Development
 - **Intern ID:** CIS262
 - **Technologies:** HTML, CSS, JavaScript
+
 ## 📌 Project Note
 
 SocialSpace is a frontend demonstration project. It uses browser Local Storage to store posts, messages, profile information, and settings. It does not use a backend server or real user authentication.
+
+🌐 Live Website
+Visit SocialSpace:
 
 ## 👩‍💻 Author
 
