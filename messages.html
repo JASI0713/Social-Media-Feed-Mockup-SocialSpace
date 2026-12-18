@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSpace | Messages</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            Social<span>Space.</span>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="messageSearch"
+                placeholder="Search people..."
+            >
+            <button id="messageSearchButton">Search</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="messages.html" class="active">Messages</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+    </header>
+    <main class="container">
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html" class="menu-item">🏠 Home</a>
+            <a href="explore.html" class="menu-item">🌍 Explore</a>
+            <a href="messages.html" class="menu-item active">💬 Messages</a>
+            <a href="notifications.html" class="menu-item">🔔 Notifications</a>
+            <a href="profile.html" class="menu-item">👤 My Profile</a>
+            <a href="settings.html" class="menu-item">⚙️ Settings</a>
+
+        </aside>
+        <section class="feed">
+
+            <div class="welcome">
+                <h1>Messages 💬</h1>
+                <p>Connect and chat with your friends.</p>
+            </div>
+            <div class="messages-container">
+
+                <div id="conversationList">
+
+                    <h2>Your Conversations</h2>
+
+                    <div class="message-person" data-name="Priya">
+                        <div class="person-avatar">👩</div>
+                        <div class="person-info">
+                            <h4>Priya</h4>
+                            <p>Hey! How are you?</p>
+                        </div>
+                        <span>10:30 AM</span>
+                    </div>
+
+                    <div class="message-person" data-name="Anu">
+                        <div class="person-avatar">👩‍🦰</div>
+                        <div class="person-info">
+                            <h4>Anu</h4>
+                            <p>See you tomorrow!</p>
+                        </div>
+                        <span>Yesterday</span>
+                    </div>
+
+                    <div class="message-person" data-name="Rahul">
+                        <div class="person-avatar">👨</div>
+                        <div class="person-info">
+                            <h4>Rahul</h4>
+                            <p>Thanks for sharing!</p>
+                        </div>
+                        <span>Yesterday</span>
+                    </div>
+
+                    <div class="message-person" data-name="David">
+                        <div class="person-avatar">🧑</div>
+                        <div class="person-info">
+                            <h4>David</h4>
+                            <p>That looks amazing!</p>
+                        </div>
+                        <span>Monday</span>
+                    </div>
+
+                    <p id="noMessageResults" style="display:none; padding:20px; text-align:center;">
+                        No conversations found.
+                    </p>
+
+                </div>
+                <div id="chatWindow" style="display: none;">
+
+                    <div class="chat-header">
+
+                        <button id="backToConversations">← Back</button>
+
+                        <h2 id="chatPersonName">Chat</h2>
+
+                    </div>
+
+                    <div id="chatMessages" class="chat-messages">
+                    </div>
+
+                    <div class="chat-input-area">
+
+                        <input
+                            type="text"
+                            id="chatInput"
+                            placeholder="Type a message..."
+                        >
+
+                        <button id="sendMessage">Send</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <aside class="right-sidebar">
+
+            <h3>People You May Know</h3>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Anu</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Arjun</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Meena</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Priya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Rahul</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>David</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Sneha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Karthik</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Nisha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Aditya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="messages.js"></script>
+
+</body>
+</html>
+
+
+

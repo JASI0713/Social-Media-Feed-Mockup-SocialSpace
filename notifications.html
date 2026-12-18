@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSpace | Notifications</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            Social<span>Space.</span>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="notificationSearch"
+                placeholder="Search notifications..."
+            >
+            <button id="notificationSearchButton">Search</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="messages.html">Messages</a>
+            <a href="notifications.html" class="active">Notifications</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+    </header>
+    <main class="container">
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html" class="menu-item">🏠 Home</a>
+            <a href="explore.html" class="menu-item">🌍 Explore</a>
+            <a href="messages.html" class="menu-item">💬 Messages</a>
+            <a href="notifications.html" class="menu-item active">🔔 Notifications</a>
+            <a href="profile.html" class="menu-item">👤 My Profile</a>
+            <a href="settings.html" class="menu-item">⚙️ Settings</a>
+
+        </aside>
+        <section class="feed">
+
+            <div class="welcome">
+                <h1>Notifications 🔔</h1>
+                <p>Stay updated with your latest activities.</p>
+            </div>
+
+            <div class="notifications-container">
+
+                <div class="notifications-header">
+
+                    <h2>Your Notifications</h2>
+
+                    <div class="notification-actions">
+
+                        <button id="markAllRead">
+                            Mark all as read
+                        </button>
+
+                        <button id="clearAllNotifications">
+                            Clear All
+                        </button>
+
+                    </div>
+
+                </div>
+                <div id="notificationList">
+
+                    <div class="notification-item unread">
+                        <div class="notification-icon">❤️</div>
+
+                        <div class="notification-info">
+                            <p><strong>Ananya</strong> liked your post.</p>
+                            <span>2 minutes ago</span>
+                        </div>
+                    </div>
+
+                    <div class="notification-item unread">
+                        <div class="notification-icon">💬</div>
+
+                        <div class="notification-info">
+                            <p><strong>Arjun</strong> commented on your post.</p>
+                            <span>15 minutes ago</span>
+                        </div>
+                    </div>
+
+                    <div class="notification-item">
+                        <div class="notification-icon">👥</div>
+
+                        <div class="notification-info">
+                            <p><strong>Meena</strong> started following you.</p>
+                            <span>Yesterday</span>
+                        </div>
+                    </div>
+
+                    <div class="notification-item">
+                        <div class="notification-icon">❤️</div>
+
+                        <div class="notification-info">
+                            <p><strong>Rahul</strong> liked your photo.</p>
+                            <span>Yesterday</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <aside class="right-sidebar">
+
+            <h3>People You May Know</h3>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Anu</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Arjun</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Meena</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Priya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Rahul</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>David</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Sneha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Karthik</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Nisha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Aditya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+        </aside>
+
+    </main>
+    <script src="notifications.js"></script>
+
+</body>
+</html>
+
+

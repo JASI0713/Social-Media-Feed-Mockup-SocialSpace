@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSpace | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            Social<span>Space.</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="messages.html">Messages</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html" class="active">Profile</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+    </header>
+    <main class="container">
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html" class="menu-item">🏠 Home</a>
+            <a href="explore.html" class="menu-item">🌍 Explore</a>
+            <a href="messages.html" class="menu-item">💬 Messages</a>
+            <a href="notifications.html" class="menu-item">🔔 Notifications</a>
+            <a href="profile.html" class="menu-item active">👤 My Profile</a>
+            <a href="settings.html" class="menu-item">⚙️ Settings</a>
+
+        </aside>
+        <section class="feed">
+
+            <div class="welcome">
+                <h1>My Profile 👤</h1>
+                <p>Manage your profile and share your moments.</p>
+            </div>
+
+            <div class="profile-container">
+
+                <div class="profile-cover"></div>
+
+                <div class="profile-details">
+                    <div class="profile-avatar" id="profileAvatar">
+
+                        <img
+                            id="profileImage"
+                            src=""
+                            alt="Profile Picture"
+                        >
+
+                        <span id="profileInitial">Y</span>
+
+                    </div>
+
+                    <input
+                        type="file"
+                        id="profileImageInput"
+                        accept="image/*"
+                        hidden
+                    >
+
+                    <button id="changeProfilePicture">
+                        Change Photo
+                    </button>
+                    <h2 id="profileName">Your Name</h2>
+
+                    <p id="profileUsername">@username</p>
+
+                    <p id="profileBio">
+                        Welcome to my SocialSpace profile! ✨
+                    </p>
+
+                    <div class="profile-stats">
+
+                        <div>
+                            <strong id="postCount">0</strong>
+                            <span>Posts</span>
+                        </div>
+
+                        <div>
+                            <strong id="followerCount">0</strong>
+                            <span>Followers</span>
+                        </div>
+
+                        <div>
+                            <strong id="followingCount">0</strong>
+                            <span>Following</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button id="editProfileButton">
+                    Edit Profile
+                </button>
+                <div class="edit-profile-modal" id="editProfileModal">
+
+                    <div class="edit-profile-box">
+
+                        <h2>Edit Your Profile</h2>
+
+                        <label>Full Name</label>
+                        <input
+                            type="text"
+                            id="editName"
+                            placeholder="Enter your name"
+                        >
+
+                        <label>Username</label>
+                        <input
+                            type="text"
+                            id="editUsername"
+                            placeholder="Enter username"
+                        >
+
+                        <label>Bio</label>
+                        <textarea
+                            id="editBio"
+                            placeholder="Write something about yourself"
+                        ></textarea>
+
+                        <div class="edit-profile-buttons">
+
+                            <button id="saveProfileButton">
+                                Save Changes
+                            </button>
+
+                            <button id="cancelProfileButton">
+                                Cancel
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="profile-posts">
+
+                <h2>My Posts</h2>
+
+                <div id="myPosts">
+                    <p>Your posts will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+        <aside class="right-sidebar">
+
+            <h3>People You May Know</h3>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Anu</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Arjun</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Meena</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Priya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Rahul</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>David</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Sneha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Karthik</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👩</div>
+                <div class="person-info">
+                    <h4>Nisha</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+            <div class="person">
+                <div class="person-avatar">👨</div>
+                <div class="person-info">
+                    <h4>Aditya</h4>
+                    <p>Suggested for you</p>
+                </div>
+                <button class="followButton">Follow</button>
+            </div>
+
+        </aside>
+
+    </main>
+    <script src="profile.js"></script>
+
+</body>
+</html>
+
+
+

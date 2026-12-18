@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialSpace | Explore</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            Social<span>Space.</span>
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="exploreSearch"
+                placeholder="Search posts..."
+            >
+            <button id="exploreSearchButton">Search</button>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html" class="active">Explore</a>
+            <a href="messages.html">Messages</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+
+    </header>
+    <main class="container">
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html" class="menu-item">🏠 Home</a>
+            <a href="explore.html" class="menu-item active">🌍 Explore</a>
+            <a href="messages.html" class="menu-item">💬 Messages</a>
+            <a href="notifications.html" class="menu-item">🔔 Notifications</a>
+            <a href="profile.html" class="menu-item">👤 My Profile</a>
+            <a href="settings.html" class="menu-item">⚙️ Settings</a>
+
+        </aside>
+        <section class="feed">
+
+            <div class="welcome">
+                <h1>Explore SocialSpace! 🌍</h1>
+                <p>Discover amazing moments, people and inspiration.</p>
+            </div>
+            <div class="explore-heading">
+                <h2>Trending Now 🔥</h2>
+                <p>Explore what's popular today.</p>
+            </div>
+            <div class="explore-grid" id="exploreGrid">
+
+                <div class="explore-card" data-category="nature">
+                    <img
+                        src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                        alt="Nature landscape"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>Beautiful Nature 🌿</h3>
+                        <p>Discover the beauty around us.</p>
+                    </div>
+                </div>
+
+                <div class="explore-card" data-category="photography">
+                    <img
+                        src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600"
+                        alt="People and moments"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>People & Moments 💜</h3>
+                        <p>Celebrate beautiful memories.</p>
+                    </div>
+                </div>
+
+                <div class="explore-card" data-category="travel">
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                        alt="Travel destination"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>Travel Adventures ✈️</h3>
+                        <p>Find your next adventure.</p>
+                    </div>
+                </div>
+
+                <div class="explore-card" data-category="creativity">
+                    <img
+                        src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600"
+                        alt="Flowers"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>Daily Inspiration 🌸</h3>
+                        <p>Little things make life beautiful.</p>
+                    </div>
+                </div>
+
+                <div class="explore-card" data-category="travel">
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600"
+                        alt="Mountains"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>Adventure Time 🏔️</h3>
+                        <p>Explore new places and experiences.</p>
+                    </div>
+                </div>
+
+                <div class="explore-card" data-category="creativity">
+                    <img
+                        src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600"
+                        alt="Celebration"
+                    >
+
+                    <div class="explore-card-info">
+                        <h3>Good Vibes 🎉</h3>
+                        <p>Share happiness everywhere.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <aside class="right-sidebar">
+            <h3>Popular Categories</h3>
+            <div class="person category-item"
+                 data-category="all"
+                 role="button"
+                 tabindex="0">
+                <div class="person-avatar">🌍</div>
+                <div class="person-info">
+                     <h4>All Categories</h4>
+                     <p>Show all explore posts</p>
+                </div>
+            </div>
+            <div class="person category-item"
+                 data-category="nature"
+                 role="button"
+                 tabindex="0">
+
+                <div class="person-avatar">🌿</div>
+
+                <div class="person-info">
+                    <h4>Nature</h4>
+                    <p>Explore nature posts</p>
+                </div>
+
+            </div>
+
+            <div class="person category-item"
+                 data-category="travel"
+                 role="button"
+                 tabindex="0">
+
+                <div class="person-avatar">✈️</div>
+
+                <div class="person-info">
+                    <h4>Travel</h4>
+                    <p>Discover new places</p>
+                </div>
+
+            </div>
+
+            <div class="person category-item"
+                 data-category="photography"
+                 role="button"
+                 tabindex="0">
+
+                <div class="person-avatar">📸</div>
+
+                <div class="person-info">
+                    <h4>Photography</h4>
+                    <p>Beautiful pictures</p>
+                </div>
+
+            </div>
+
+            <div class="person category-item"
+                 data-category="creativity"
+                 role="button"
+                 tabindex="0">
+
+                <div class="person-avatar">🎨</div>
+
+                <div class="person-info">
+                    <h4>Creativity</h4>
+                    <p>Creative inspiration</p>
+                </div>
+
+            </div>
+
+        </aside>
+        <div class="explore-modal" id="exploreModal">
+
+            <span
+                class="close-explore-modal"
+                id="closeExploreModal"
+            >&times;</span>
+
+            <img
+                id="exploreModalImage"
+                src=""
+                alt="Explore image preview"
+            >
+
+            <p id="exploreModalTitle"></p>
+
+        </div>
+    </main>
+    <script src="explore.js"></script>
+
+</body>
+</html>

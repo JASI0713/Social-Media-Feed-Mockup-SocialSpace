@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SocialSpace | Settings</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            Social<span>Space.</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="messages.html">Messages</a>
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html">Profile</a>
+            <a href="settings.html" class="active">Settings</a>
+        </nav>
+
+    </header>
+    <main class="container settings-layout">
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html" class="menu-item">🏠 Home</a>
+            <a href="explore.html" class="menu-item">🌍 Explore</a>
+            <a href="messages.html" class="menu-item">💬 Messages</a>
+            <a href="notifications.html" class="menu-item">🔔 Notifications</a>
+            <a href="profile.html" class="menu-item">👤 My Profile</a>
+            <a href="settings.html" class="menu-item active">⚙️ Settings</a>
+
+        </aside>
+        <section class="feed settings-feed">
+
+            <div class="settings-container">
+
+                <div class="settings-heading">
+                    <h1>Settings</h1>
+                    <p>Manage your account preferences and privacy.</p>
+                </div>
+                <section class="settings-card">
+
+                    <h2>Account Settings</h2>
+                    <p>Update your personal account information.</p>
+
+                    <label for="settingsName">Full Name</label>
+                    <input type="text" id="settingsName"
+                        placeholder="Enter your name">
+
+                    <label for="settingsUsername">Username</label>
+                    <input type="text" id="settingsUsername"
+                        placeholder="Enter username">
+
+                    <label for="settingsBio">Bio</label>
+                    <textarea id="settingsBio"
+                        placeholder="Write something about yourself"></textarea>
+
+                    <button id="saveAccountSettings">
+                        Save Changes
+                    </button>
+
+                </section>
+                <section class="settings-card">
+
+                    <h2>Privacy Settings</h2>
+                    <p>Control who can see your profile.</p>
+
+                    <div class="settings-option">
+
+                        <div>
+                            <h3>Private Account</h3>
+                            <p>Only approved followers can see your posts.</p>
+                        </div>
+
+                        <input type="checkbox" id="privateAccount">
+
+                    </div>
+
+                </section>
+                <section class="settings-card">
+
+                    <h2>Notification Settings</h2>
+                    <p>Choose which notifications you want to receive.</p>
+
+                    <div class="settings-option">
+                        <span>Message Notifications</span>
+                        <input type="checkbox" id="messageNotifications" checked>
+                    </div>
+
+                    <button id="saveNotificationSettings">
+                        Save Preferences
+                    </button>
+
+                </section>
+                <section class="settings-card">
+
+                    <h2>Change Password</h2>
+                    <p>Update your password (frontend demo only).</p>
+
+                    <label for="currentPassword">Current Password</label>
+                    <input type="password" id="currentPassword"
+                        placeholder="Current password">
+
+                    <label for="newPassword">New Password</label>
+                    <input type="password" id="newPassword"
+                        placeholder="New password">
+
+                    <label for="confirmPassword">Confirm New Password</label>
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm new password">
+
+                    <button id="changePasswordButton">
+                        Change Password
+                    </button>
+                    <div id="settingsMessage" class="settings-message"></div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script src="settings.js"></script>
+
+</body>
+</html>
+
+
