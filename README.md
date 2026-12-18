@@ -51,7 +51,7 @@ SocialSpace is a frontend social media website developed using HTML, CSS, and Ja
 SocialSpace is a frontend demonstration project. It uses browser Local Storage to store posts, messages, profile information, and settings. It does not use a backend server or real user authentication.
 
 🌐 Live Website
-Visit SocialSpace:
+Visit SocialSpace: https://jasi0713.github.io/Social-Media-Feed-Mockup-SocialSpace/
 
 ## 👩‍💻 Author
 
